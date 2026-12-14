@@ -1,5 +1,6 @@
 ---
-Title: Welcome to my blog!
+title: Welcome to my blog!
+date: 2026-12-14
 ---
 ## My Python Tower of Hanoi solution!
 ```python
